@@ -1,0 +1,5 @@
+{
+  "name": "NoteMaster AI",
+  "description": "An intelligent study assistant inspired by NotebookLM. Upload files to generate knowledge frameworks, mind maps, and interactive quizzes to master any subject.",
+  "requestFramePermissions": []
+}
